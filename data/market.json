@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T11:02:49.735Z",
+  "generatedAt": "2026-12-08T07:40:09.386Z",
   "groups": {
     "fx": {
       "state": "ok",
-      "asof": "2026-12-04",
-      "fetchedAt": "2026-12-04T11:02:49.735Z",
+      "asof": "2026-12-07",
+      "fetchedAt": "2026-12-08T07:40:09.386Z",
       "source": "boi"
     },
     "quotes": {
@@ -32,13 +32,13 @@
     "cpi": {
       "state": "ok",
       "asof": "2026-10-31",
-      "fetchedAt": "2026-12-01T10:54:15.180Z",
+      "fetchedAt": "2026-12-08T07:40:09.386Z",
       "source": "cbs"
     }
   },
   "tickers": {},
   "fx": {
-    "usdIls": 3.291,
-    "asof": "2026-12-04"
+    "usdIls": 3.289,
+    "asof": "2026-12-07"
   }
 }
