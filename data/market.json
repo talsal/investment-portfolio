@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-17T02:22:38.316Z",
+  "generatedAt": "2026-12-18T01:29:22.356Z",
   "groups": {
     "fx": {
       "state": "ok",
-      "asof": "2026-12-16",
-      "fetchedAt": "2026-12-17T02:22:38.316Z",
+      "asof": "2026-12-17",
+      "fetchedAt": "2026-12-18T01:29:22.356Z",
       "source": "boi"
     },
     "quotes": {
@@ -38,7 +38,7 @@
   },
   "tickers": {},
   "fx": {
-    "usdIls": 3.379,
-    "asof": "2026-12-16"
+    "usdIls": 3.363,
+    "asof": "2026-12-17"
   }
 }
